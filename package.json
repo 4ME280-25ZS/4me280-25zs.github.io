@@ -1,0 +1,11 @@
+{
+  "name": "4me280-25zs-site-generator",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "generate": "node src/generate.js"
+  },
+  "dependencies": {
+    "@octokit/rest": "^19.0.7"
+  }
+}
